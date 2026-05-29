@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+
+credentials.json
+token.json
+curriculo.pdf
+*.xlsx
+
+data/
